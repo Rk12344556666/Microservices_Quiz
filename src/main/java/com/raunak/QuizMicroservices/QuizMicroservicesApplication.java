@@ -10,6 +10,7 @@ public class QuizMicroservicesApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(QuizMicroservicesApplication.class, args);
+        System.out.println("new feature 1");
 	}
 
 }
